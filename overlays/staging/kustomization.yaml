@@ -21,13 +21,13 @@ patches:
 images:
 - name: fjpiedade/broadcaster
   newName: fjpiedade/broadcaster
-  newTag: ab2a00a14e822861583c3d5116a9a5ec2946a99a
+  newTag: 043dfe61fca7fc7679289304aa3f61933b3a063a
 - name: fjpiedade/todo-app
   newName: fjpiedade/todo-app
-  newTag: ab2a00a14e822861583c3d5116a9a5ec2946a99a
+  newTag: 043dfe61fca7fc7679289304aa3f61933b3a063a
 - name: fjpiedade/todo-backend
   newName: fjpiedade/todo-backend
-  newTag: ab2a00a14e822861583c3d5116a9a5ec2946a99a
+  newTag: 043dfe61fca7fc7679289304aa3f61933b3a063a
 - name: fjpiedade/todo-generator
   newName: fjpiedade/todo-generator
-  newTag: ab2a00a14e822861583c3d5116a9a5ec2946a99a
+  newTag: 043dfe61fca7fc7679289304aa3f61933b3a063a
